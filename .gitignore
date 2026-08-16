@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Scratch / helper scripts (internal use only)
+add_final_steps.py
+add_step2.py
+add_step3.py
+add_step4.py
+add_step5.py
+add_step678.py
+append_task1.py
+append_tasks_2_to_6.py
+create_notebook.py
+check.py
+run_cv.py
+task1.py
+fix_notebook.py
+fix_notebook2.py
+fill_observations.py
+export_model.py
+extract_plot_stats.py
+generate_poster_plots.py
+generate_bmi_boxplot.py
+generate_heatmap.py
+generate_histogram.py
+generate_reason_barcharts.py
+generate_rf_importances.py
+organize_poster_plots.py
+
+# Intermediate plot outputs (keep only poster_visuals)
+poster_plots/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large binary files
+*.xls
+*.arff
